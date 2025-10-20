@@ -1,0 +1,11 @@
+{
+  "name": "rewind-bridge",
+  "version": "1.0.0",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "fs-extra": "^11.1.1",
+    "node-schedule": "^2.1.1",
+    "playwright": "^1.47.0"
+  }
+}
